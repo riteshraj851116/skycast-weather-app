@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skycast Weather</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Dynamic background layers -->
+  <div class="bg-layer" id="bgLayer"></div>
+  <div class="bg-overlay" id="bgOverlay"></div>
+  <div class="particles" id="particles"></div>
+
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">SKY<span>CAST</span></div>
+      <div class="header-controls">
+        <div class="unit-toggle">
+          <button class="unit-btn active" id="btnC" data-unit="metric">°C</button>
+          <button class="unit-btn" id="btnF" data-unit="imperial">°F</button>
+        </div>
+        <button class="geo-btn" id="geoBtn" title="Use my location">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="9" stroke-dasharray="4 2"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Search -->
+    <div class="search-wrap">
+      <div class="search-bar">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" id="cityInput" placeholder="Search city…" autocomplete="off"/>
+        <button id="searchBtn">GO</button>
+      </div>
+      <div class="suggestions" id="suggestions"></div>
+    </div>
+
+    <!-- Main Weather Card -->
+    <div id="mainOutput"></div>
+
+    <!-- Forecast Section -->
+    <div id="forecastOutput"></div>
+
+    <!-- Hourly Section -->
+    <div id="hourlyOutput"></div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
